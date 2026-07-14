@@ -1,0 +1,10 @@
+pyTelegramBotAPI==4.26.0
+Flask==3.0.3
+gunicorn==23.0.0
+python-dotenv==1.0.1
+services:
+  - type: web
+    name: lootsagarbot
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python main.py"
